@@ -1,0 +1,57 @@
+{
+  "admin": {
+    "loginName": "shibila",
+    "loginpassword": "shi12345"
+  },
+  "menus": [
+    {
+      "id": "aa28",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpiBXfv-aFgiEpIJmvZxaVkrc3QfTF1gQReg&s",
+      "productName": "Mandhi King",
+      "description": "mutton biriyani",
+      "productPrice": "200"
+    },
+    {
+      "id": "303e",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpiBXfv-aFgiEpIJmvZxaVkrc3QfTF1gQReg&s",
+      "productName": "Mandhi King",
+      "description": "mutton biriyani",
+      "productPrice": "200"
+    }
+  ],
+  "users": [
+    {
+      "id": "9267",
+      "name": "shibila",
+      "email": "shibila@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "af63",
+      "name": "amal",
+      "email": "amal@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "c447",
+      "name": "shamal",
+      "email": "shamal@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "4dfc",
+      "name": "rifad",
+      "email": "rifad@gmail.com",
+      "password": "Rifad123"
+    }
+  ],
+  "cstmrName": [
+    {
+      "id": "3797",
+      "cstmrName": "s",
+      "cstmrEmail": "shibila@gmail.com",
+      "cstmrNo": "9876543210",
+      "cstmrMsg": "goooooooooooood"
+    }
+  ]
+}
